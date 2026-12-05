@@ -12,8 +12,6 @@
 
 
 
-## stack
-
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" />
@@ -26,9 +24,6 @@
   <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" />
 </p>
 
----
-
-## activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mrdollar2024&theme=dark&hide_border=true&background=000000&ring=E11D2E&fire=E11D2E&currStreakLabel=E11D2E&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9E9E9E" />
