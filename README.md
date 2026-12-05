@@ -2,9 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=slice&color=0:000000,100:E11D2E&height=220&section=header&text=0xAurex%20PROTOCOL&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=404%3A%20motivation%20not%20found%2C%20but%20code%20still%20shipping&descColor=FFFFFF&descSize=16&descAlignY=64" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=1200&color=E11D2E&center=true&vCenter=true&width=620&lines=%3E+decrypting+profile...;%3E+Web3+%7C+Airdrops+%7C+On-chain+Analytics;%3E+building+in+public+from+Zurich;%3E+status%3A+shipping" />
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/0xAurex-PROTOCOL-E11D2E?style=for-the-badge&labelColor=000000" />
