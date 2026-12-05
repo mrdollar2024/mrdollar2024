@@ -14,33 +14,6 @@
 
 ---
 
-## whoami
-
-<pre>
-$ whoami
-> 0xAurex PROTOCOL (mrdollar2024)
-
-$ cat identity.txt
-> org    : CipherLabs
-> base   : Zurich, Switzerland
-> focus  : Web3 / Airdrops / On-chain tools
-> motto  : 404: motivation not found, but code still shipping
-
-$ status
-> [OK] shipping...
-</pre>
-
----
-
-## pinned_projects
-
-| Project | Description |
-|---|---|
-| [**GiveRep**](https://github.com/mrdollar2024/GiveRep) | Reputation-focused project, overview inside the repo |
-| [**Otomato-Airdrop-Wrapped-Dashboard**](https://github.com/mrdollar2024/Otomato-Airdrop-Wrapped-Dashboard) | Track airdrop history, wallet rankings, achievements, and on-chain activity with a personalized Wrapped dashboard |
-| [**-soundness-**](https://github.com/mrdollar2024/-soundness-) | Soundness setup and public key notes |
-
----
 
 ## stack
 
